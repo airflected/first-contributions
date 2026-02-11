@@ -1,6 +1,7 @@
 # Contributors
 - [Mohammed Munaaf](https://github.com/MohammedMunaaf)
-- [Srushti Wadi](https://github.com/srushti1705) 
+- [Srushti Wadi](https://github.com/srushti1705)
+- [airflected](https://github.com/airflected)
 - [24f2006619](https://github.com/24f2006619)
 - [Amrutha Ponduri](https://github.com/amrutha-ponduri)
  [Maheshnanappanayaka](https://github.com/Datawithmahi)
